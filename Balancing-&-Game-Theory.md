@@ -1,2 +1,5 @@
 # Balance Megapost
 In this wikipage I will document every mechanical detail and decision mentally as to why. Previously, I have decided to take a rather arcade-y and a non-serious or even a shallow approach to gameplay elements and I have decided to change the theory and my approach, all of below will detail my changes in full.
+
+# Crafting & Looting
+I know this might be considered a small and a rather inconsequential part of gameplay but I've taken a different approach to how a majority of crafting is done. In the past, either junk items were required or crafting materials were demanded but never both in any recipe as of yet. I elected to change that as I had felt that there was some items that were outright neglected and never used as a method for crafting _something_ and I am changing that going forward with this new design. There will be recipes that will solely require crafting materials and some that don't and need junk items instead but there will be a good portion of recipes that will require both and I will be taking steps to ensure that all items are useful in some manner and are not thrown away using the trashing mechanic.
